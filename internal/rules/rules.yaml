@@ -1,0 +1,8 @@
+# Default Rules for EnvGuard
+rules:
+  - name: "AWS Key"
+    pattern: "AKIA[0-9A-Z]{16}"
+    severity: "CRITICAL"
+  - name: "GitHub Token"
+    pattern: "ghp_[0-9a-zA-Z]{36}"
+    severity: "CRITICAL"

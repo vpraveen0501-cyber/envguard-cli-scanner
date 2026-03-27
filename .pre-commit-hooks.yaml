@@ -1,0 +1,7 @@
+- id: envguard-scan
+  name: EnvGuard Secret Scanner
+  description: Scans for secrets in the repository before commit.
+  entry: envguard-cli-scanner --format table
+  language: system
+  files: \.(env|json|yaml|yml|txt|md|go|js|py|sh)$
+  pass_filenames: false
